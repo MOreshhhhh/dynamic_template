@@ -1,0 +1,22 @@
+# Node modules
+**/node_modules/
+
+# Environment files
+**/.env
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+build/
+dist/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
